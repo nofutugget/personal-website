@@ -1,0 +1,89 @@
+/* Style file for personal website. */
+html {
+  /* Root font settings */
+  font-size: 16px;
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+
+  text-align: center;
+}
+
+/* Body and header customization */
+/* rem = root em = font-size for root <html> element */
+/*
+clamp(minimum, preferred, maximum) lets you dynamically scale font size.
+This is helpful for mobile users and people who like to zoom on webpages.
+*/
+
+body {
+  /* 
+  For properties that take two values:
+  - the first affects the top and bottom
+  - the second affects the left and right
+  */
+  margin: 0 auto; /* "auto" = split space evenly */
+  padding: 0.2rem 1rem 0.2rem 1rem; /* order: top, right, bottom, left */
+  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+  line-height: 1.6;
+}
+
+h1 {
+  margin: 0;
+  padding: 0.5rem 0;
+  font-size: clamp(2.25rem, 1.82rem + 2.14vw, 3.75rem); /* 36px → 60px */
+  line-height: 1.15;
+}
+
+h2 {
+  font-size: clamp(1.875rem, 1.55rem + 1.61vw, 3rem);   /* 30px → 48px */
+  line-height: 1.2;
+}
+
+h3 {
+  font-size: clamp(1.5rem, 1.29rem + 1.07vw, 2.25rem);  /* 24px → 36px */
+  line-height: 1.35;
+}
+
+h4 {
+  font-size: clamp(1.25rem, 1.11rem + 0.71vw, 1.75rem); /* 20px → 28px */
+  line-height: 1.4;
+}
+
+h5 {
+  font-size: clamp(1.125rem, 1.05rem + 0.36vw, 1.375rem); /* 18px → 22px */
+  line-height: 1.4;
+}
+
+h6 {
+  font-size: clamp(1rem, 0.96rem + 0.18vw, 1.125rem);   /* 16px → 18px */
+  line-height: 1.4;
+}
+
+/* Text customization */
+/* Define a centered box class that you can put text in. */
+.centered-box {
+  width: 70%;
+  margin: 0 auto;
+  padding: 0 1rem 1rem 1rem;
+  text-align: left;
+}
+
+
+/* Image customization */
+
+/*
+Images are inline elements, not block ones.
+To be able to do stuff you would be able to do on blocks, like set margins, 
+you need to give images block-level behavior with "display."
+*/
+img {
+  /* To center the image, uncomment the lines below. */
+  /*
+  display: block;
+  margin: 0 auto;
+  */
+
+  max-width: 15%; /* relative to containing block width */
+}
