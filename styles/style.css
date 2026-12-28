@@ -1,4 +1,9 @@
 /* Style file for personal website. */
+/* Define root variables for consistent styling across the site. */
+:root {
+  --heading-margin: 1.25rem 0 1.25rem 0;
+}
+
 html {
   /* Root font settings */
   font-size: 16px;
@@ -30,43 +35,53 @@ body {
 }
 
 h1 {
-  margin: 0;
+  margin: var(--heading-margin);
   padding: 0.5rem 0;
   font-size: clamp(2.25rem, 1.82rem + 2.14vw, 3.75rem); /* 36px → 60px */
   line-height: 1.15;
 }
 
 h2 {
+  margin: var(--heading-margin);
   font-size: clamp(1.875rem, 1.55rem + 1.61vw, 3rem);   /* 30px → 48px */
   line-height: 1.2;
 }
 
 h3 {
+  margin: var(--heading-margin);
   font-size: clamp(1.5rem, 1.29rem + 1.07vw, 2.25rem);  /* 24px → 36px */
   line-height: 1.35;
 }
 
 h4 {
+  margin: var(--heading-margin);
   font-size: clamp(1.25rem, 1.11rem + 0.71vw, 1.75rem); /* 20px → 28px */
   line-height: 1.4;
 }
 
 h5 {
+  margin: var(--heading-margin);
   font-size: clamp(1.125rem, 1.05rem + 0.36vw, 1.375rem); /* 18px → 22px */
   line-height: 1.4;
 }
 
 h6 {
+  margin: var(--heading-margin);
   font-size: clamp(1rem, 0.96rem + 0.18vw, 1.125rem);   /* 16px → 18px */
   line-height: 1.4;
 }
 
 /* Text customization */
-/* Define a centered box class that you can put text in. */
+/* 
+
+Define a centered box class that you can put text in.
+Having this be separate from the body element gives you more freedom to customize the webpage in the future.
+
+*/
 .centered-box {
-  width: 70%;
+  width: 60%;
   margin: 0 auto;
-  padding: 0 1rem 1rem 1rem;
+  padding: 0 1rem 0.5rem 1rem;
   text-align: left;
 }
 
@@ -84,6 +99,5 @@ img {
   display: block;
   margin: 0 auto;
   */
-
   max-width: 15%; /* relative to containing block width */
 }
